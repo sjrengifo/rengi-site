@@ -2,16 +2,18 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Beat It · Adivina la canción</title>
-  <meta name="description" content="Beat It es un juego de fiesta para adivinar canciones: escucha unos segundos de un hit y nómbralo antes que tus amigos.">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Beat It es el juego musical para jugar en grupo con un solo celular: escucha un clip, adivina la canción y pásale el celular al siguiente.">
+  <meta name="theme-color" content="#0a0f24">
+  <link rel="icon" href="icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="wrap">
     <header class="top">
-      <a class="brand" href="./"><span>Beat It</span></a>
+      <a class="brand" href="./"><img src="icon.png" alt=""><span>Beat It</span></a>
       <nav class="top">
         <a href="#soporte">Soporte</a>
         <a href="privacy.html">Privacidad</a>
@@ -22,32 +24,46 @@
     <main>
       <!-- ===== Español ===== -->
       <section class="hero">
-        <h1>Escucha 5 segundos. <span class="hl">Adivina el hit.</span></h1>
-        <p class="lead">Beat It es un juego de fiesta para adivinar canciones con tus amigos, en un solo celular.</p>
+        <h1>Escucha. Adivina. <span class="hl">Pásalo.</span></h1>
+        <p class="lead">Beat It es el juego musical para jugar en grupo con un solo celular. Al final, el podio dice quién sabe más de música.</p>
+        <span class="badge">Próximamente en el App Store · iPhone</span>
       </section>
 
-      <div class="video" id="demo">
-        <iframe src="https://drive.google.com/file/d/103dc7OgGQCIGeCHe1fRO6OjWG2HCZCSW/preview" title="Demo de Beat It" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
-      </div>
+      <ul class="shots" aria-label="Capturas de Beat It">
+        <li><figure><img src="../img/beatit-inicio.jpg" alt="Pantalla de inicio" loading="lazy" width="431" height="934"><figcaption>Inicio</figcaption></figure></li>
+        <li><figure><img src="../img/beatit-musica.jpg" alt="Elegir qué suena" loading="lazy" width="431" height="934"><figcaption>¿Qué suena?</figcaption></figure></li>
+        <li><figure><img src="../img/beatit-pasalo.jpg" alt="Pásale el celular al siguiente" loading="lazy" width="431" height="934"><figcaption>Pásalo</figcaption></figure></li>
+        <li><figure><img src="../img/beatit-turno.jpg" alt="Turno con cuatro opciones" loading="lazy" width="431" height="934"><figcaption>¿Qué canción es?</figcaption></figure></li>
+        <li><figure><img src="../img/beatit-podio.jpg" alt="Podio con el disco de oro" loading="lazy" width="431" height="934"><figcaption>Podio</figcaption></figure></li>
+      </ul>
 
       <h2>Cómo se juega</h2>
       <div class="card">
         <ol class="steps">
-          <li><b class="n">1</b><span>Juega solo o con hasta 12 personas y elige la música: Top Colombia, tus artistas, álbumes o una mezcla al azar.</span></li>
-          <li><b class="n">2</b><span>Pásale el celular al siguiente jugador. Suena un fragmento corto de una canción.</span></li>
-          <li><b class="n">3</b><span>Adivina antes de que se acabe el tiempo: elige entre 4 opciones (Fácil) o búscala tú mismo (Difícil). Entre más rápido, más puntos.</span></li>
-          <li><b class="n">4</b><span>Al final de cada turno se revela la canción y puedes abrirla completa en Deezer.</span></li>
+          <li><b class="n">1</b><span>Arma la mesa: de 1 a 12 jugadores. Elige qué suena: Top Hits de Colombia, géneros, tus artistas o tus álbumes.</span></li>
+          <li><b class="n">2</b><span>Escucha: suena un clip de unos segundos (tú eliges cuántos, de 3 a 15).</span></li>
+          <li><b class="n">3</b><span>Adivina antes de que el disco se detenga. Fácil: elige entre 4 opciones. Difícil: escribe el nombre y búscalo. Entre más rápido, más puntos.</span></li>
+          <li><b class="n">4</b><span>Pásale el celular al siguiente. Al final, el ganador se lleva el disco de oro, y puedes compartir el podio.</span></li>
         </ol>
       </div>
-      <p class="muted">Gratis, sin anuncios, sin compras y sin cuentas. Los fragmentos de 30 segundos los proporciona Deezer.</p>
+      <ul class="features">
+        <li>Modo oscuro y claro, y efectos de sonido que puedes silenciar.</li>
+        <li>Cada canción tiene un enlace para escucharla completa en Deezer.</li>
+        <li>Gratis, sin anuncios, sin compras y sin cuentas.</li>
+      </ul>
+      <p class="muted">Los clips de 30 segundos son cortesía de Deezer.</p>
 
       <h2 id="soporte">Soporte</h2>
       <h3>¿Necesito una cuenta de Deezer?</h3>
-      <p>No. Beat It usa los fragmentos públicos de 30 segundos. Solo necesitas conexión a internet.</p>
+      <p>No. Beat It usa los clips públicos de 30 segundos. Solo necesitas conexión a internet.</p>
       <h3>No suena la música</h3>
-      <p>Revisa tu conexión y que el volumen del celular no esté en silencio.</p>
+      <p>Revisa tu conexión y el volumen del celular. Si la música está en pausa por mantenimiento, la app te lo dice antes de empezar.</p>
+      <h3>¿Cómo quito los efectos de sonido?</h3>
+      <p>En la pantalla de inicio, toca el botón del parlante (junto al de tema). Las canciones siguen sonando.</p>
+      <h3>¿Por qué me pide permiso para fotos?</h3>
+      <p>Solo si compartes el podio y eliges “Guardar imagen”. Beat It únicamente agrega esa imagen; nunca ve tus fotos.</p>
       <h3>¿Guardan mis datos?</h3>
-      <p>No. Los nombres de los jugadores solo existen durante la partida en tu celular. Lee la <a href="privacy.html">política de privacidad</a>.</p>
+      <p>No. Los nombres de los jugadores solo existen en tu celular. Lee la <a href="privacy.html">política de privacidad</a>.</p>
       <h3>Contacto</h3>
       <p>¿Encontraste un error o tienes una idea? Escríbenos a <a href="mailto:beatitcol@gmail.com">beatitcol@gmail.com</a>.</p>
 
@@ -56,28 +72,38 @@
       <!-- ===== English ===== -->
       <div lang="en" id="en">
         <section class="hero">
-          <h1>Hear 5 seconds. <span class="hl">Name the hit.</span></h1>
-          <p class="lead">Beat It is a party game for guessing songs with your friends, on one phone. <a href="#demo">Watch the demo</a>.</p>
+          <h1>Listen. Guess. <span class="hl">Pass it on.</span></h1>
+          <p class="lead">Beat It is the music game for groups, on one phone. At the end, the podium shows who knows music best.</p>
+          <span class="badge">Coming soon to the App Store · iPhone</span>
         </section>
 
         <h2>How to play</h2>
         <div class="card">
           <ol class="steps">
-            <li><b class="n">1</b><span>Play solo or with up to 12 people and pick the music: Top Colombia, your artists, albums, or a random mix.</span></li>
-            <li><b class="n">2</b><span>Pass the phone to the next player. A short clip of a song plays.</span></li>
-            <li><b class="n">3</b><span>Guess before time runs out: pick from 4 options (Easy) or search for it yourself (Hard). The faster you answer, the more points you get.</span></li>
-            <li><b class="n">4</b><span>Each turn ends by revealing the song, which you can open in full on Deezer.</span></li>
+            <li><b class="n">1</b><span>Set the table: 1 to 12 players. Pick the music: Colombia's Top Hits, genres, your artists or your albums.</span></li>
+            <li><b class="n">2</b><span>Listen: a clip of a few seconds plays (you choose how many, from 3 to 15).</span></li>
+            <li><b class="n">3</b><span>Guess before the record stops. Easy: pick from 4 options. Hard: type the name and search for it. The faster, the more points.</span></li>
+            <li><b class="n">4</b><span>Pass the phone on. At the end, the winner takes the gold record, and you can share the podium.</span></li>
           </ol>
         </div>
-        <p class="muted">Free, with no ads, no purchases and no accounts. The 30-second previews are provided by Deezer.</p>
+        <ul class="features">
+          <li>Dark and light mode, and sound effects you can mute.</li>
+          <li>Every song links to the full track on Deezer.</li>
+          <li>Free, with no ads, no purchases and no accounts.</li>
+        </ul>
+        <p class="muted">The 30-second previews are provided by Deezer.</p>
 
         <h2 id="support">Support</h2>
         <h3>Do I need a Deezer account?</h3>
         <p>No. Beat It uses Deezer's public 30-second previews. You only need an internet connection.</p>
-        <h3>There's no sound</h3>
-        <p>Check your connection and make sure the phone isn't on silent.</p>
+        <h3>There's no music</h3>
+        <p>Check your connection and the phone's volume. If music is paused for maintenance, the app tells you before the game starts.</p>
+        <h3>How do I turn off the sound effects?</h3>
+        <p>On the home screen, tap the speaker button (next to the theme button). Songs keep playing.</p>
+        <h3>Why does it ask for photo access?</h3>
+        <p>Only if you share the podium and choose “Save Image”. Beat It only adds that image; it never sees your photos.</p>
         <h3>Do you keep my data?</h3>
-        <p>No. Player names only exist on your phone during the game. Read the <a href="privacy.html#en">privacy policy</a>.</p>
+        <p>No. Player names only exist on your phone. Read the <a href="privacy.html#en">privacy policy</a>.</p>
         <h3>Contact</h3>
         <p>Found a bug or have an idea? Email <a href="mailto:beatitcol@gmail.com">beatitcol@gmail.com</a>.</p>
       </div>
