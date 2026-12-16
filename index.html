@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-title-en="RENGI S.A.S. · Software studio in Cali">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,14 +13,17 @@
     <header class="top">
       <a class="brand" href="./">RENGI</a>
       <nav class="top">
-        <a href="#apps">Apps</a>
+        <span data-lang="es"><a href="#apps">Apps</a>
         <a href="#contacto">Contacto</a>
-        <a href="#en" lang="en">English</a>
+        <a class="lang-switch" href="#en" lang="en">English</a></span>
+        <span data-lang="en" lang="en" hidden><a href="#apps-en">Apps</a>
+        <a href="#contact">Contact</a>
+        <a class="lang-switch" href="#es" lang="es">Español</a></span>
       </nav>
     </header>
 
     <main>
-      <!-- ===== Español ===== -->
+      <div data-lang="es">
       <h1>Software hecho con curiosidad.</h1>
       <p class="lead">RENGI S.A.S. es un estudio de software en Cali, Colombia. Diseñamos y desarrollamos apps móviles propias para iOS y Android, del primer boceto a la tienda de aplicaciones.</p>
 
@@ -92,11 +95,9 @@
         <dt>Razón social</dt><dd>RENGI S.A.S.</dd>
         <dt>Domicilio</dt><dd>Cali, Valle del Cauca, Colombia</dd>
       </dl>
+      </div>
 
-      <hr class="lang">
-
-      <!-- ===== English ===== -->
-      <div lang="en" id="en">
+      <div lang="en" data-lang="en">
         <h1>Software made with curiosity.</h1>
         <p class="lead">RENGI S.A.S. is a software studio in Cali, Colombia. We design and build our own mobile apps for iOS and Android, from the first sketch to the app store.</p>
 
@@ -116,7 +117,7 @@
           </div>
         </div>
 
-        <h2>Apps</h2>
+        <h2 id="apps-en">Apps</h2>
         <article class="project">
           <div class="project-head">
             <img src="beat-it-icon.png" alt="Beat It icon">
@@ -155,7 +156,7 @@
         <h2>About</h2>
         <p>RENGI was founded by Samuel Rengifo, a Software and Telematics Engineering student at Universidad Icesi in Cali, who loves understanding how things work and turning ideas into products people use.</p>
 
-        <h2>Contact</h2>
+        <h2 id="contact">Contact</h2>
         <dl class="legal">
           <dt>Email</dt><dd><a href="mailto:contacto@rengisas.com">contacto@rengisas.com</a></dd>
           <dt>Legal name</dt><dd>RENGI S.A.S.</dd>
@@ -170,5 +171,6 @@
       <p>© 2026 RENGI S.A.S. · Cali, Colombia</p>
     </footer>
   </div>
+  <script src="lang.js"></script>
 </body>
 </html>

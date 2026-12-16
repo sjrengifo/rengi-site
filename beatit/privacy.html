@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-title-en="Privacy · Beat It">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,13 +14,15 @@
     <header class="top">
       <a class="brand" href="./"><img src="icon.png" alt=""><span>Beat It</span></a>
       <nav class="top">
-        <a href="./#soporte">Soporte</a>
-        <a href="#en" lang="en">English</a>
+        <span data-lang="es"><a href="./#soporte">Soporte</a>
+        <a class="lang-switch" href="#en" lang="en">English</a></span>
+        <span data-lang="en" lang="en" hidden><a href="./#support">Support</a>
+        <a class="lang-switch" href="#es" lang="es">Español</a></span>
       </nav>
     </header>
 
     <main>
-      <!-- ===== Español ===== -->
+      <div data-lang="es">
       <h1>Política de privacidad</h1>
       <p class="muted">Vigente desde el 16 de diciembre de 2026.</p>
 
@@ -51,11 +53,9 @@
 
       <h2>Cambios</h2>
       <p>Si la app empieza a usar información de otra forma, actualizaremos esta página y la fecha de vigencia antes de que el cambio llegue a la app.</p>
+      </div>
 
-      <hr class="lang">
-
-      <!-- ===== English ===== -->
-      <div lang="en" id="en">
+      <div lang="en" data-lang="en">
         <h1>Privacy policy</h1>
         <p class="muted">Effective December 16, 2026.</p>
 
@@ -96,5 +96,6 @@
       <p>Beat It no está afiliado con Deezer. · Beat It is not affiliated with Deezer.</p>
     </footer>
   </div>
+  <script src="../lang.js"></script>
 </body>
 </html>
