@@ -6,5 +6,4 @@ Static site served by GitHub Pages at https://rengisas.com.
 - `img/beatit-*.jpg`: Beat It screenshots, scaled from `docs/store-screenshots/ios/` in the BeatIt repo.
 - `beatit/`: Beat It site, support and privacy policy (the App Store privacy and support URLs), in the app's
   "Medianoche" look. Font: Bricolage Grotesque, SIL Open Font License (`beatit/fonts/OFL-BricolageGrotesque.txt`).
-- `beatit/status.json`: the app's remote music switch (`musicEnabled`). Set it to `false` to stop all clips without an update.
 - `lang.js`: Spanish/English switch for every page. Each page has a `data-lang="es"` and a `data-lang="en"` part and shows one; `#en` (or a link to an anchor in the English part) opens it in English.
