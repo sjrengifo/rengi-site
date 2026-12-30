@@ -6,6 +6,7 @@ Static site served by GitHub Pages at https://rengisas.com.
 - `img/beatit-*.jpg`: Beat It screenshots, scaled from `docs/store-screenshots/ios/` in the BeatIt repo.
 - `img/hookazo/`: Hookazo icon, demo loops, posters and product photos, copied from `apps/web/public/` in the
   estudio-ugc repo.
+- `img/winnr/icon.svg`: Winnr icon (the app's favicon). The Winnr panel's dashboard is a mock with sample data.
 - `site.js`: home page motion (scroll reveals, demo videos that play only while on screen).
 - `beatit/`: Beat It site, support and privacy policy (the App Store privacy and support URLs), in the app's
   "Medianoche" look. Font: Bricolage Grotesque, SIL Open Font License (`beatit/fonts/OFL-BricolageGrotesque.txt`).
